@@ -1,0 +1,745 @@
+[
+  {
+    "slug": "video",
+    "name": "视频创作",
+    "projects": [
+      {
+        "id": "video-1",
+        "title": "西部计划",
+        "desc": "在采访、送别和登车之间，串起志愿者启程的故事。独立完成现场拍摄、全片剪辑与发布封面。",
+        "eyebrow": "共青团江苏省委新媒体中心 / 实习作品",
+        "slides": [],
+        "video": "./western-plan.mp4",
+        "poster": "assets/new/video-1-player.webp",
+        "tags": [
+          "现场拍摄",
+          "全片剪辑",
+          "封面设计",
+          "发布优化"
+        ],
+        "proofs": [
+          {
+            "src": "assets/new/video-1-proof-0.webp",
+            "full": "assets/new/video-1-proof-0.webp",
+            "alt": "西部计划｜微信公众号发布记录"
+          },
+          {
+            "src": "west-edit.webp",
+            "full": "west-edit.webp",
+            "alt": "西部计划｜剪辑制作工程"
+          },
+          {
+            "src": "west-cover.webp",
+            "full": "west-cover.webp",
+            "alt": "西部计划｜发布封面设计"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://weixin.qq.com/sph/A8oJlguauW",
+            "label": "微信视频号｜江苏共青团官方发布"
+          }
+        ],
+        "dimensions": [
+          720,
+          406
+        ]
+      },
+      {
+        "id": "video-2",
+        "title": "宁青夜校",
+        "desc": "把镜头带进青年夜校，记录下班后的另一种生活。参与采访提纲沟通，完成拍摄、课程剪辑和字幕包装。",
+        "eyebrow": "共青团江苏省委新媒体中心 / 实习作品",
+        "slides": [],
+        "video": "./youth-night-school.mp4",
+        "poster": "assets/new/video-2-player.webp",
+        "tags": [
+          "脚本沟通",
+          "现场拍摄",
+          "课程剪辑",
+          "字幕包装"
+        ],
+        "proofs": [
+          {
+            "src": "assets/new/video-2-proof-0.webp",
+            "full": "assets/new/video-2-proof-0.webp",
+            "alt": "宁青夜校｜共创发布记录"
+          },
+          {
+            "src": "assets/new/video-2-proof-1.webp",
+            "full": "assets/new/video-2-proof-1.webp",
+            "alt": "宁青夜校｜微信公众号发布记录"
+          },
+          {
+            "src": "assets/new/video-2-proof-2.webp",
+            "full": "assets/new/video-2-proof-2.webp",
+            "alt": "宁青夜校｜微信公众号补充记录"
+          },
+          {
+            "src": "night-edit.webp",
+            "full": "night-edit.webp",
+            "alt": "宁青夜校｜剪辑制作工程"
+          },
+          {
+            "src": "night-cover.webp",
+            "full": "night-cover.webp",
+            "alt": "宁青夜校｜发布封面设计"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://weixin.qq.com/sph/AfR5YIBTmZ",
+            "label": "微信视频号｜官方发布版本一"
+          }
+        ],
+        "dimensions": [
+          406,
+          720
+        ]
+      },
+      {
+        "id": "video-3",
+        "title": "邓稼先逝世40周年纪念短片",
+        "desc": "以“一个名字消失了28年”为切口，组织史料、内容结构和剪辑节奏，完成纪念短片与封面。",
+        "eyebrow": "共青团江苏省委新媒体中心 / 实习作品",
+        "slides": [],
+        "video": "./deng-jiaxian.mp4",
+        "poster": "assets/new/video-3-player.webp",
+        "tags": [
+          "史料核验",
+          "内容结构",
+          "视频剪辑",
+          "封面设计"
+        ],
+        "proofs": [
+          {
+            "src": "assets/new/video-3-proof-0.webp",
+            "full": "assets/new/video-3-proof-0.webp",
+            "alt": "邓稼先纪念短片｜哔哩哔哩发布记录"
+          },
+          {
+            "src": "assets/new/video-3-proof-1.webp",
+            "full": "assets/new/video-3-proof-1.webp",
+            "alt": "邓稼先纪念短片｜微信公众号发布记录"
+          },
+          {
+            "src": "assets/new/video-3-proof-2.webp",
+            "full": "assets/new/video-3-proof-2.webp",
+            "alt": "邓稼先纪念短片｜微博发布记录"
+          },
+          {
+            "src": "deng-edit.webp",
+            "full": "deng-edit.webp",
+            "alt": "邓稼先逝世40周年纪念短片｜剪辑制作工程"
+          },
+          {
+            "src": "deng-cover.webp",
+            "full": "deng-cover.webp",
+            "alt": "邓稼先逝世40周年纪念短片｜发布封面设计"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://weixin.qq.com/sph/AX0TCf8cXx",
+            "label": "微信视频号｜官方发布"
+          }
+        ],
+        "dimensions": [
+          406,
+          720
+        ]
+      },
+      {
+        "id": "video-4",
+        "title": "8·15 历史纪念视频",
+        "desc": "以真实历史影像梳理记忆与当下，完成素材整理、叙事剪辑、视觉包装与规范校对。",
+        "eyebrow": "共青团江苏省委新媒体中心 / 实习作品",
+        "slides": [],
+        "video": "./japan-surrender.mp4",
+        "poster": "assets/new/video-4-player.webp",
+        "tags": [
+          "真实影像",
+          "结构梳理",
+          "成片剪辑",
+          "规范校对"
+        ],
+        "proofs": [
+          {
+            "src": "assets/new/video-4-proof-0.webp",
+            "full": "assets/new/video-4-proof-0.webp",
+            "alt": "8·15纪念视频｜哔哩哔哩发布记录"
+          },
+          {
+            "src": "assets/new/video-4-proof-1.webp",
+            "full": "assets/new/video-4-proof-1.webp",
+            "alt": "8·15纪念视频｜微信公众号发布记录"
+          },
+          {
+            "src": "assets/new/video-4-proof-2.webp",
+            "full": "assets/new/video-4-proof-2.webp",
+            "alt": "8·15纪念视频｜微博发布记录"
+          },
+          {
+            "src": "japan-edit.webp",
+            "full": "japan-edit.webp",
+            "alt": "8·15 历史纪念视频｜剪辑制作工程"
+          },
+          {
+            "src": "japan-cover.webp",
+            "full": "japan-cover.webp",
+            "alt": "8·15 历史纪念视频｜发布封面设计"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://weixin.qq.com/sph/Ab1wk0OSIV",
+            "label": "微信视频号｜官方发布"
+          }
+        ],
+        "dimensions": [
+          720,
+          406
+        ]
+      },
+      {
+        "id": "posters",
+        "title": "节点海报与视频封面",
+        "desc": "围绕八一建军节与南京街访主题，完成视觉构思、画面合成和发布封面设计。",
+        "eyebrow": "主题视觉",
+        "slides": [
+          {
+            "src": "assets/selected/army-selected.webp",
+            "full": "assets/selected/army-selected.webp",
+            "alt": "八一建军节主题海报",
+            "width": 900,
+            "height": 1600
+          },
+          {
+            "src": "assets/selected/nanjing-video-cover.webp",
+            "full": "assets/selected/nanjing-video-cover.webp",
+            "alt": "南京街访发布封面",
+            "width": 900,
+            "height": 1600
+          }
+        ],
+        "tags": [
+          "主题构思",
+          "视觉合成",
+          "发布适配"
+        ],
+        "proofs": [
+          {
+            "src": "assets/selected/army-project.webp",
+            "full": "assets/selected/army-project.webp",
+            "alt": "Photoshop 制作工程"
+          }
+        ]
+      },
+      {
+        "id": "behind-scenes",
+        "title": "实习现场",
+        "desc": "从现场拍摄到后期剪辑，在真实的内容生产过程中完成影像表达。",
+        "eyebrow": "幕后记录",
+        "slides": [
+          {
+            "src": "assets/selected/field-shoot.webp",
+            "full": "assets/selected/field-shoot.webp",
+            "alt": "现场拍摄记录",
+            "width": 738,
+            "height": 1600
+          },
+          {
+            "src": "assets/selected/field-edit.webp",
+            "full": "assets/selected/field-edit.webp",
+            "alt": "后期制作记录",
+            "width": 756,
+            "height": 1009
+          }
+        ],
+        "tags": [
+          "现场拍摄",
+          "后期制作"
+        ]
+      },
+      {
+        "id": "ae-motion",
+        "title": "AE 界面动效",
+        "desc": "搭建直播界面结构，编排评论区动画与互动元素，完成图层动画及后期素材交付。",
+        "eyebrow": "江苏广播电视总台 / 实习制作",
+        "slides": [],
+        "video": "live-motion.mp4",
+        "poster": "assets/selected/ae-live-poster.webp",
+        "tags": [
+          "界面搭建",
+          "评论区动画",
+          "互动编排"
+        ],
+        "proofs": [
+          {
+            "src": "assets/selected/ae-live-project.webp",
+            "full": "assets/selected/ae-live-project.webp",
+            "alt": "AE 图层与时间线"
+          }
+        ],
+        "note": "当前播放为5秒绿背动效素材；制作工程可在下方查看。",
+        "dimensions": [
+          1920,
+          1080
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "aigc",
+    "name": "AIGC 影像",
+    "projects": [
+      {
+        "id": "life-chorus",
+        "title": "生命同歌",
+        "desc": "以生命与自然为主题，将不同物种、环境与运动节奏组织为一段创意影像。通过画面衔接和声音节奏，建立人与自然之间的情感联系。",
+        "eyebrow": "学生创意影像 / 江苏科学艺术大赛优秀作品奖",
+        "slides": [],
+        "video": "life-chorus.mp4",
+        "poster": "assets/new/life-film-poster.webp",
+        "tags": [
+          "创意影像",
+          "素材组织",
+          "剪辑表达"
+        ],
+        "dimensions": [
+          960,
+          540
+        ],
+        "proofs": [
+          {
+            "src": "assets/work-068-preview.webp",
+            "full": "assets/work-068.webp",
+            "alt": "《生命同歌》｜江苏省科学与艺术创新大赛优秀作品奖"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "brand",
+    "name": "品牌视觉",
+    "projects": [
+      {
+        "id": "pet-brand",
+        "title": "宠爱有方",
+        "desc": "以“有方”为品牌概念，围绕穿着与玩耍两类场景，组织品牌标志、产品选型与包装说明，探索从视觉识别到使用体验的完整表达。",
+        "eyebrow": "宠物用品品牌 / 课程策划与视觉设计",
+        "slides": [
+          {
+            "src": "assets/selected/pet-logo.webp",
+            "full": "assets/selected/pet-logo.webp",
+            "alt": "宠爱有方｜品牌标志",
+            "width": 1299,
+            "height": 1600
+          },
+          {
+            "src": "assets/selected/pet-wear.webp",
+            "full": "assets/selected/pet-wear.webp",
+            "alt": "穿着有方｜产品与选码说明应用概念",
+            "width": 1491,
+            "height": 1055
+          },
+          {
+            "src": "assets/selected/pet-play.webp",
+            "full": "assets/selected/pet-play.webp",
+            "alt": "玩耍有方｜互动产品与包装应用概念",
+            "width": 1490,
+            "height": 1054
+          }
+        ],
+        "tags": [
+          "品牌概念",
+          "视觉识别",
+          "应用系统"
+        ],
+        "cover": "assets/selected/pet-wear.webp"
+      },
+      {
+        "id": "white-noise",
+        "title": "白噪音驿",
+        "desc": "用克制的灰阶、简洁的标志与一致的应用规范，建立酒店品牌的识别秩序。精选标志规范、色彩体系与基础办公应用，呈现从识别到使用的设计过程。",
+        "eyebrow": "酒店品牌视觉识别系统 / 课程设计",
+        "slides": [
+          {
+            "src": "assets/selected/white-noise-07.webp",
+            "full": "assets/selected/white-noise-07.webp",
+            "alt": "标志墨稿与灰阶规范",
+            "width": 1600,
+            "height": 566
+          },
+          {
+            "src": "assets/selected/white-noise-14.webp",
+            "full": "assets/selected/white-noise-14.webp",
+            "alt": "标准色与明度体系",
+            "width": 1600,
+            "height": 566
+          },
+          {
+            "src": "assets/selected/white-noise-17.webp",
+            "full": "assets/selected/white-noise-17.webp",
+            "alt": "名片、信纸与信封应用",
+            "width": 1600,
+            "height": 566
+          }
+        ],
+        "tags": [
+          "品牌概念",
+          "视觉识别",
+          "应用系统"
+        ],
+        "cover": "assets/selected/white-noise-17.webp"
+      }
+    ]
+  },
+  {
+    "slug": "visual",
+    "name": "视觉设计",
+    "projects": [
+      {
+        "id": "healing",
+        "title": "显愈之境",
+        "desc": "以“接住、显影、长成”构建连续的情绪疗愈视觉体系，从情绪的安放、识别到成长，让抽象感受获得具体的视觉表达。",
+        "eyebrow": "情绪疗愈主题视觉 / 江苏科学艺术大赛二等奖",
+        "slides": [
+          {
+            "src": "assets/work-080.webp",
+            "full": "assets/work-080.webp",
+            "alt": "接住：情绪软着陆",
+            "width": 640,
+            "height": 905
+          },
+          {
+            "src": "assets/work-081.webp",
+            "full": "assets/work-081.webp",
+            "alt": "显影：情绪开始说话",
+            "width": 640,
+            "height": 905
+          },
+          {
+            "src": "assets/work-082.webp",
+            "full": "assets/work-082.webp",
+            "alt": "长成：情绪成为能力",
+            "width": 640,
+            "height": 905
+          }
+        ],
+        "tags": [
+          "情绪主题",
+          "视觉叙事",
+          "系列展板"
+        ]
+      },
+      {
+        "id": "type-culture",
+        "title": "字体与文化主题",
+        "desc": "以字体、城市与传统工艺为切入点，探索文字形态、文化意象和版式表达。",
+        "eyebrow": "视觉设计",
+        "slides": [
+          {
+            "src": "assets/selected/type-kino.webp",
+            "full": "assets/selected/type-kino.webp",
+            "alt": "实验字体与视觉构成",
+            "width": 1131,
+            "height": 1600
+          },
+          {
+            "src": "assets/selected/nanjing-poster.webp",
+            "full": "assets/selected/nanjing-poster.webp",
+            "alt": "总要来趟南京吧｜城市主题海报",
+            "width": 1131,
+            "height": 1600
+          },
+          {
+            "src": "assets/selected/fan-design.webp",
+            "full": "assets/selected/fan-design.webp",
+            "alt": "一扇清风｜传统工艺视觉设计",
+            "width": 1131,
+            "height": 1600
+          }
+        ],
+        "tags": [
+          "实验字体",
+          "城市主题",
+          "文化视觉"
+        ]
+      },
+      {
+        "id": "culture-space",
+        "title": "文创与展示空间",
+        "desc": "提炼文化元素，组织信息与版面，并延展到包装、文创及展示空间。",
+        "eyebrow": "视觉设计",
+        "slides": [
+          {
+            "src": "assets/selected/peace-cultural.webp",
+            "full": "assets/selected/peace-cultural.webp",
+            "alt": "纸承祈愿·翼载和平｜系列文创设计",
+            "width": 1132,
+            "height": 1600
+          },
+          {
+            "src": "assets/selected/solar-packaging.webp",
+            "full": "assets/selected/solar-packaging.webp",
+            "alt": "二十四节气巧克力包装设计",
+            "width": 1139,
+            "height": 1600
+          }
+        ],
+        "tags": [
+          "文化文创",
+          "包装设计",
+          "展示应用"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "practice",
+    "name": "宣传实践",
+    "projects": [
+      {
+        "id": "field-visit",
+        "title": "宣传采风与电视采访",
+        "desc": "参与内蒙古团省委主办的宣传采风活动，开展宣传内容与影像实践，并接受内蒙古电视台采访。",
+        "eyebrow": "宣传实践",
+        "slides": [
+          {
+            "src": "assets/selected/practice-interview.webp",
+            "full": "assets/selected/practice-interview.webp",
+            "alt": "内蒙古宣传采风与采访记录",
+            "width": 1279,
+            "height": 1600
+          }
+        ],
+        "tags": [
+          "宣传采风",
+          "影像记录",
+          "电视采访"
+        ]
+      },
+      {
+        "id": "writing",
+        "title": "宣传写作与署名发布",
+        "desc": "围绕青年实践与校园活动整理图文内容，完成文字、图片与发布表达。",
+        "eyebrow": "公开稿件",
+        "slides": [
+          {
+            "src": "assets/selected/practice-youth.webp",
+            "full": "assets/selected/practice-youth.webp",
+            "alt": "金审青年｜推文与署名",
+            "width": 1360,
+            "height": 792
+          },
+          {
+            "src": "assets/selected/practice-china.webp",
+            "full": "assets/selected/practice-china.webp",
+            "alt": "中国网｜文章署名记录",
+            "width": 739,
+            "height": 1600
+          }
+        ],
+        "tags": [
+          "图文写作",
+          "图片采集",
+          "署名发布"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "photography",
+    "name": "摄影精选",
+    "projects": [
+      {
+        "id": "photo-1",
+        "title": "江面与桥",
+        "desc": "记录光线、结构与日常里的片刻。",
+        "eyebrow": "Nikon D750 / 摄影精选",
+        "slides": [
+          {
+            "src": "assets/work-051.webp",
+            "full": "assets/work-051.webp",
+            "alt": "江面与桥",
+            "width": 1440,
+            "height": 872
+          }
+        ]
+      },
+      {
+        "id": "photo-2",
+        "title": "城市的光轨",
+        "desc": "记录光线、结构与日常里的片刻。",
+        "eyebrow": "Nikon D750 / 摄影精选",
+        "slides": [
+          {
+            "src": "assets/work-054.webp",
+            "full": "assets/work-054.webp",
+            "alt": "城市的光轨",
+            "width": 1626,
+            "height": 1080
+          }
+        ]
+      },
+      {
+        "id": "photo-3",
+        "title": "叶间暖光",
+        "desc": "记录光线、结构与日常里的片刻。",
+        "eyebrow": "Nikon D750 / 摄影精选",
+        "slides": [
+          {
+            "src": "assets/work-052.webp",
+            "full": "assets/work-052.webp",
+            "alt": "叶间暖光",
+            "width": 1626,
+            "height": 1080
+          }
+        ]
+      },
+      {
+        "id": "photo-4",
+        "title": "窗与光影",
+        "desc": "记录光线、结构与日常里的片刻。",
+        "eyebrow": "Nikon D750 / 摄影精选",
+        "slides": [
+          {
+            "src": "assets/work-061.webp",
+            "full": "assets/work-061.webp",
+            "alt": "窗与光影",
+            "width": 1376,
+            "height": 882
+          }
+        ]
+      },
+      {
+        "id": "photo-5",
+        "title": "日落时分",
+        "desc": "记录光线、结构与日常里的片刻。",
+        "eyebrow": "Nikon D750 / 摄影精选",
+        "slides": [
+          {
+            "src": "assets/work-059.webp",
+            "full": "assets/work-059.webp",
+            "alt": "日落时分",
+            "width": 1080,
+            "height": 1618
+          }
+        ]
+      },
+      {
+        "id": "photo-6",
+        "title": "雪落江南",
+        "desc": "记录光线、结构与日常里的片刻。",
+        "eyebrow": "Nikon D750 / 摄影精选",
+        "slides": [
+          {
+            "src": "assets/work-065.webp",
+            "full": "assets/work-065.webp",
+            "alt": "雪落江南",
+            "width": 1626,
+            "height": 1080
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "honors",
+    "name": "专业荣誉",
+    "projects": [
+      {
+        "id": "award-1",
+        "title": "《显愈之境》｜江苏省科学与艺术创新大赛二等奖",
+        "desc": "作品与专业训练的记录。点击画面可查看完整证明。",
+        "eyebrow": "专业荣誉",
+        "slides": [
+          {
+            "src": "assets/new/award-healing.webp",
+            "full": "assets/award-healing.png",
+            "alt": "《显愈之境》｜江苏省科学与艺术创新大赛二等奖",
+            "width": 1191,
+            "height": 1684
+          }
+        ]
+      },
+      {
+        "id": "award-2",
+        "title": "《光屿重构》｜未来设计师省级赛三等奖",
+        "desc": "作品与专业训练的记录。点击画面可查看完整证明。",
+        "eyebrow": "专业荣誉",
+        "slides": [
+          {
+            "src": "assets/work-071-preview.webp",
+            "full": "assets/work-071.webp",
+            "alt": "《光屿重构》｜未来设计师省级赛三等奖",
+            "width": 1000,
+            "height": 1355
+          }
+        ]
+      },
+      {
+        "id": "award-3",
+        "title": "《生命同歌》｜江苏省科学与艺术创新大赛优秀作品奖",
+        "desc": "作品与专业训练的记录。点击画面可查看完整证明。",
+        "eyebrow": "专业荣誉",
+        "slides": [
+          {
+            "src": "assets/work-068-preview.webp",
+            "full": "assets/work-068.webp",
+            "alt": "《生命同歌》｜江苏省科学与艺术创新大赛优秀作品奖",
+            "width": 990,
+            "height": 1400
+          }
+        ]
+      },
+      {
+        "id": "award-4",
+        "title": "外研社·国才杯｜英语组综合能力赛项三等奖",
+        "desc": "作品与专业训练的记录。点击画面可查看完整证明。",
+        "eyebrow": "专业荣誉",
+        "slides": [
+          {
+            "src": "assets/work-070-preview.webp",
+            "full": "assets/work-070.webp",
+            "alt": "外研社·国才杯｜英语组综合能力赛项三等奖",
+            "width": 990,
+            "height": 1400
+          }
+        ]
+      },
+      {
+        "id": "award-5",
+        "title": "麟创杯｜人工智能知识竞赛三等奖",
+        "desc": "作品与专业训练的记录。点击画面可查看完整证明。",
+        "eyebrow": "专业荣誉",
+        "slides": [
+          {
+            "src": "assets/work-069-preview.webp",
+            "full": "assets/work-069.webp",
+            "alt": "麟创杯｜人工智能知识竞赛三等奖",
+            "width": 990,
+            "height": 1400
+          }
+        ]
+      },
+      {
+        "id": "award-6",
+        "title": "AIGC 设计师证书",
+        "desc": "作品与专业训练的记录。点击画面可查看完整证明。",
+        "eyebrow": "专业荣誉",
+        "slides": [
+          {
+            "src": "assets/selected/aigc-certificate.webp",
+            "full": "assets/selected/aigc-certificate.webp",
+            "alt": "AIGC 设计师证书",
+            "width": 1200,
+            "height": 846
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geng040322.github.io/sitemap.xml
