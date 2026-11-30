@@ -10,7 +10,7 @@
         "eyebrow": "共青团江苏省委新媒体中心 / 实习作品",
         "slides": [],
         "video": "./western-plan.mp4",
-        "poster": "assets/new/video-1-player.webp",
+        "poster": "assets/west-cover.webp",
         "tags": [
           "现场拍摄",
           "全片剪辑",
@@ -43,7 +43,8 @@
         "dimensions": [
           720,
           406
-        ]
+        ],
+        "cover": "assets/west-cover.webp"
       },
       {
         "id": "video-2",

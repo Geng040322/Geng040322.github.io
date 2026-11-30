@@ -1,0 +1,97 @@
+.channel-section { padding-block: 44px 80px; border-top: 1px solid var(--line); background: #0b0e0ee6; }
+.channel-section > :is(.section-top, .channel-heading, .channel-grid) { max-width: 1840px; margin-inline: auto; }
+.channel-section .section-top { margin-bottom: 28px; }
+.channel-heading h2 { margin: 0 0 26px; font: 500 52px/1.14 Outfit, 'Microsoft YaHei', sans-serif; }
+.channel-grid { container: channels / inline-size; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+
+.channel-card {
+  --pad: 25px; --capture-limit: 188px; --tools-height: 36px;
+  position: relative; isolation: isolate; overflow: hidden; container-type: size;
+  display: grid; grid-template-columns: minmax(min-content, 1fr) minmax(0, 1fr); gap: 16px; align-items: end;
+  width: 100%; min-width: 0; aspect-ratio: 2 / 1; min-height: 218px; max-height: 360px;
+  padding: var(--pad); border: 1px solid #394041; border-radius: 6px; background: #172126; color: #fff;
+}
+.channel-art, .channel-card::before { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.channel-picture { display: contents; }
+.channel-card source { display: none; }
+.channel-art { z-index: -2; object-fit: cover; object-position: var(--focal, 50% 50%); }
+[data-social="bilibili"] { --focal: 43% 56%; }
+[data-social="douyin"] { --focal: 55% 55%; }
+[data-social="xiaohongshu"] { --focal: 53% 52%; }
+[data-social="xinpianchang"] { --focal: 50% 58%; }
+.channel-card::before {
+  content: ''; z-index: -1;
+  background: linear-gradient(0deg, #060a10ed, #060a109c 19%, #060a1020 46%, transparent 64%),
+    linear-gradient(146deg, #07101bbe, #07101b0a 34%, transparent 51%);
+}
+.channel-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.channel-id, .channel-mark { position: absolute; top: var(--pad); display: flex; align-items: center; height: var(--tools-height); pointer-events: none; }
+.channel-id { left: var(--pad); font: italic 19px/1 Georgia, serif; font-variant-numeric: tabular-nums; text-shadow: 0 1px 3px #061019; }
+.channel-mark { left: calc(var(--pad) + 32px); padding-left: 11px; color: #fff; text-shadow: 0 1px 3px #061019; }
+.channel-mark::before { content: ''; position: absolute; left: 0; width: 1px; height: 13px; background: #fffa; }
+.channel-mark svg { width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+[data-social="xiaohongshu"] .channel-mark svg { width: 41px; }
+.channel-arrow { position: absolute; top: var(--pad); right: var(--pad); width: var(--tools-height); height: var(--tools-height); display: grid; place-items: center;
+  border: 1px solid #ffffff82; border-radius: 50%; background: #10171c76; color: #fff; pointer-events: none; }
+.channel-arrow svg { width: 18px; height: 18px; }
+.channel-text { grid-area: 1 / 1; min-width: min-content; display: grid; gap: 5px; align-self: end; pointer-events: none; }
+.channel-text strong { font: 500 32px/1.16 Outfit, 'Microsoft YaHei', sans-serif; }
+.channel-text strong [lang="en"] { font-size: .94em; white-space: nowrap; }
+.channel-text small { color: #f1f1ed; font: 500 var(--caption)/1.5 Manrope, 'Microsoft YaHei', sans-serif; text-wrap: pretty; }
+@container (max-width: 23rem) {
+  .channel-text { position: relative; isolation: isolate; }
+  .channel-text::before {
+    content: ''; position: absolute; z-index: -1; inset: -1.5rem -2rem calc(-1 * var(--pad)) calc(-1 * var(--pad));
+    background: linear-gradient(90deg, #080c12c9, #080c12b8 calc(100% - 2rem), transparent);
+    mask-image: linear-gradient(0deg, black calc(100% - 1.5rem), transparent);
+  }
+}
+.channel-preview { grid-area: 1 / 2; place-self: end;
+  width: min(100%, var(--capture-limit), calc((100cqh - var(--tools-height) - 12px) * var(--capture-ratio))); }
+.channel-preview img { width: 100%; height: auto; border-radius: 3px; outline: 1px solid #ffffff6b; box-shadow: 0 4px 14px #03060777; }
+.channel-section [lang="en"], html[lang="en"] .channel-section [lang="zh"] { display: none; }
+html[lang="en"] .channel-section [lang="en"] { display: inline; }
+
+@media (min-width: 701px) and (hover: hover) and (pointer: fine) {
+  .channel-mark { transition: opacity .22s ease; }
+  .channel-preview { opacity: 0; transform: translateY(6px); transition: opacity .24s ease, transform .38s var(--ease); }
+  .channel-card:is(:hover, :focus-visible) .channel-preview { opacity: 1; transform: none; }
+  .channel-card:is(:hover, :focus-visible) .channel-mark { opacity: 0; }
+  .channel-card:is(:hover, :focus-visible) .channel-arrow { color: #0c1214; background: #f4f4ed; border-color: #f4f4ed; }
+}
+@media (min-width: 701px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .channel-art { transition: transform .55s var(--ease); }
+  .channel-card:is(:hover, :focus-visible) .channel-art { transform: scale(1.022); }
+}
+@media (min-width: 1800px) {
+  .channel-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .channel-card { --pad: 22px; --capture-limit: 152px; aspect-ratio: 1.43; min-height: 244px; }
+  .channel-text strong { font-size: 28px; }
+}
+@media (max-width: 1050px) {
+  .channel-card { --pad: 18px; --capture-limit: 150px; --tools-height: 32px; gap: 12px; }
+  .channel-text strong { font-size: 23px; }
+}
+@media (max-width: 700px) {
+  .channel-section { padding-block: 26px 44px; }
+  .channel-section .section-top { margin-bottom: 20px; }
+  .channel-heading h2 { font-size: 34px; margin-bottom: 20px; }
+  .channel-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .channel-card { --capture-limit: 132px; aspect-ratio: 1.58; min-height: 200px; max-height: 310px; }
+  [data-social="xinpianchang"] { --focal: 96% 58%; }
+}
+@media (max-width: 360px) {
+  .channel-card { --pad: 14px; --tools-height: 30px; gap: 10px; min-height: 187px; }
+  .channel-text strong { font-size: 20px; }
+}
+/* Large reading text needs its own line below the profile, not a fixed-height poster. */
+@container channels (max-width: 16.5rem) {
+  .channel-card { container-type: inline-size; grid-template: var(--tools-height) 1fr auto / minmax(0,1fr); gap: .5rem;
+    aspect-ratio: auto; min-height: 15rem; max-height: none; }
+  .channel-preview { grid-area: 2 / 1; width: min(47%, 132px); }
+  .channel-text { grid-area: 3 / 1; min-width: 0; justify-self: start; }
+  .channel-text strong { font-size: 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .channel-card .channel-preview, .channel-card .channel-mark { transition: none; transform: none; }
+}

@@ -104,3 +104,10 @@ contact='''<main class="contact-main shell" id="main"><h1>期待下一次<br>创
 (ROOT/'favicon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="4" fill="#0A0D10"/><path d="M15 18h34v8H23v20h18v-7H31v-8h18v23H15Z" fill="#EEEEE7"/><path d="M41 10h13v13h-7v-6h-6Z" fill="#CEDDA7"/></svg>')
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://geng040322.github.io/'+p+'</loc></url>' for p in [x[0]+'.html' for x in ORDER]+['cases/'+p['id']+'.html' for c in CHAPTERS for p in c['projects']])+'</urlset>')
 print(f'Built {len(ORDER)} chapter pages and {sum(len(c["projects"]) for c in CHAPTERS)} independent case pages.')
+
+# Keep the approved color spatial homepage when rebuilding the legacy case pages.
+import shutil
+spatial_home = SRC / 'spatial-home'
+if spatial_home.is_dir():
+ shutil.copytree(spatial_home, ROOT, dirs_exist_ok=True)
+ print('Restored the approved color spatial homepage and its runtime assets.')

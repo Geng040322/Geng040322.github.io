@@ -1,0 +1,93 @@
+{
+  "west": [
+    "./assets/west-cover.webp",
+    "./assets/image5.jpeg",
+    "./assets/image13.jpeg",
+    "./assets/image14.jpeg"
+  ],
+  "night-school": [
+    "./assets/image16.jpeg",
+    "./assets/image15.jpeg",
+    "./assets/image17.jpeg"
+  ],
+  "deng": [
+    "./assets/image18.jpeg",
+    "./assets/image19.jpeg",
+    "./assets/image20.jpeg"
+  ],
+  "history": [
+    "./assets/image21.jpeg",
+    "./assets/image22.jpeg",
+    "./assets/image23.jpeg"
+  ],
+  "life": [
+    "./assets/image40.jpeg",
+    "./assets/image41.jpeg",
+    "./assets/image42.jpeg"
+  ],
+  "lin": [
+    "./assets/image6.jpeg",
+    "./assets/image34.jpeg",
+    "./assets/image35.jpeg",
+    "./assets/image36.jpeg",
+    "./assets/image37.jpeg"
+  ],
+  "pink": [
+    "./assets/image7.jpeg",
+    "./assets/image38.jpeg",
+    "./assets/image39.jpeg"
+  ],
+  "pet": [
+    "./assets/image45.jpeg",
+    "./assets/image46.png",
+    "./assets/image43.jpeg",
+    "./assets/image47.jpeg",
+    "./assets/image48.jpeg"
+  ],
+  "hotel": [
+    "./assets/image49.jpeg",
+    "./assets/image9.png",
+    "./assets/image50.png",
+    "./assets/image51.png",
+    "./assets/image52.png",
+    "./assets/image53.png"
+  ],
+  "healing": [
+    "./assets/image10.jpeg",
+    "./assets/image56.jpeg",
+    "./assets/image57.jpeg",
+    "./assets/image58.jpeg"
+  ],
+  "culture": [
+    "./assets/image62.jpeg",
+    "./assets/image63.jpeg"
+  ],
+  "type": [
+    "./assets/image59.jpeg",
+    "./assets/image60.jpeg",
+    "./assets/image61.jpeg"
+  ],
+  "ae": [
+    "./assets/image30.png",
+    "./assets/image31.png"
+  ],
+  "poster": [
+    "./assets/image24.jpeg",
+    "./assets/image25.png",
+    "./assets/image26.jpeg"
+  ],
+  "practice": [
+    "./assets/image64.jpeg",
+    "./assets/image65.jpeg",
+    "./assets/image66.jpeg",
+    "./assets/image67.jpeg",
+    "./assets/image68.jpeg"
+  ],
+  "honors": [
+    "./assets/image76.png",
+    "./assets/image77.jpeg",
+    "./assets/image78.jpeg",
+    "./assets/image79.jpeg",
+    "./assets/image80.jpeg"
+  ]
+}

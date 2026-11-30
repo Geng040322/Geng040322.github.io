@@ -1,0 +1,378 @@
+[
+  {
+    "id": "west",
+    "category": "films",
+    "image": "./assets/west-cover.webp",
+    "title": {
+      "zh": "西部计划",
+      "en": "Journey West"
+    },
+    "subtitle": {
+      "zh": "现场拍摄 / 全片剪辑 / 发布封面",
+      "en": "现场拍摄 / 全片剪辑 / 发布封面"
+    },
+    "width": 1086,
+    "height": 1448,
+    "href": "https://weixin.qq.com/sph/A8oJlguauW"
+  },
+  {
+    "id": "night-school",
+    "category": "films",
+    "image": "./assets/image16.jpeg",
+    "title": {
+      "zh": "宁青夜校",
+      "en": "After Hours"
+    },
+    "subtitle": {
+      "zh": "让青年生活被看见 / 拍摄与剪辑",
+      "en": "让青年生活被看见 / 拍摄与剪辑"
+    },
+    "width": 1086,
+    "height": 1448,
+    "href": "https://weixin.qq.com/sph/AfR5YIBTmZ"
+  },
+  {
+    "id": "deng",
+    "category": "films",
+    "image": "./assets/image18.jpeg",
+    "title": {
+      "zh": "一个名字消失了28年",
+      "en": "A Name Remembered"
+    },
+    "subtitle": {
+      "zh": "邓稼先逝世40周年 / 影像搜集与剪辑",
+      "en": "邓稼先逝世40周年 / 影像搜集与剪辑"
+    },
+    "width": 1672,
+    "height": 941,
+    "href": "https://www.bilibili.com/video/BV1Dp3e6yEzk/"
+  },
+  {
+    "id": "history",
+    "category": "films",
+    "image": "./assets/image21.jpeg",
+    "title": {
+      "zh": "记忆与当下",
+      "en": "Memory & the Present"
+    },
+    "subtitle": {
+      "zh": "历史纪念影像 / 史料整理与成片剪辑",
+      "en": "历史纪念影像 / 史料整理与成片剪辑"
+    },
+    "width": 1672,
+    "height": 941,
+    "href": "https://www.bilibili.com/video/BV1vPgc6REYs/"
+  },
+  {
+    "id": "life",
+    "category": "ai",
+    "image": "./assets/image40.jpeg",
+    "title": {
+      "zh": "生命同歌",
+      "en": "Chorus of Life"
+    },
+    "subtitle": {
+      "zh": "学生创意影像 / 江苏科学艺术大赛获奖作品",
+      "en": "学生创意影像 / 江苏科学艺术大赛获奖作品"
+    },
+    "width": 1280,
+    "height": 720,
+    "href": "https://geng040322.github.io/life-chorus.mp4"
+  },
+  {
+    "id": "lin",
+    "category": "ai",
+    "image": "./assets/image6.jpeg",
+    "title": {
+      "zh": "反差，写进画面",
+      "en": "A Different Scene"
+    },
+    "subtitle": {
+      "zh": "林志炫VCR相关视觉素材 / 场景生成与镜头构图",
+      "en": "林志炫VCR相关视觉素材 / 场景生成与镜头构图"
+    },
+    "width": 2560,
+    "height": 1441,
+    "href": "https://geng040322.github.io/cases/lin-vcr.html"
+  },
+  {
+    "id": "photo-01",
+    "category": "photography",
+    "image": "./assets/work-051.webp",
+    "title": {
+      "zh": "江面与桥",
+      "en": "Across the River"
+    },
+    "subtitle": {
+      "zh": "Nikon D750 / 摄影精选",
+      "en": "Nikon D750 / 摄影精选"
+    },
+    "width": 1440,
+    "height": 872
+  },
+  {
+    "id": "photo-02",
+    "category": "photography",
+    "image": "./assets/work-054.webp",
+    "title": {
+      "zh": "城市的光轨",
+      "en": "City in Motion"
+    },
+    "subtitle": {
+      "zh": "Nikon D750 / 摄影精选",
+      "en": "Nikon D750 / 摄影精选"
+    },
+    "width": 1626,
+    "height": 1080
+  },
+  {
+    "id": "photo-03",
+    "category": "photography",
+    "image": "./assets/work-052.webp",
+    "title": {
+      "zh": "叶间暖光",
+      "en": "Light Between Leaves"
+    },
+    "subtitle": {
+      "zh": "Nikon D750 / 摄影精选",
+      "en": "Nikon D750 / 摄影精选"
+    },
+    "width": 1626,
+    "height": 1080
+  },
+  {
+    "id": "photo-04",
+    "category": "photography",
+    "image": "./assets/work-061.webp",
+    "title": {
+      "zh": "窗与光影",
+      "en": "Windows & Shadows"
+    },
+    "subtitle": {
+      "zh": "Nikon D750 / 摄影精选",
+      "en": "Nikon D750 / 摄影精选"
+    },
+    "width": 1376,
+    "height": 882
+  },
+  {
+    "id": "photo-05",
+    "category": "photography",
+    "image": "./assets/work-059.webp",
+    "title": {
+      "zh": "日落时分",
+      "en": "At Sunset"
+    },
+    "subtitle": {
+      "zh": "Nikon D750 / 摄影精选",
+      "en": "Nikon D750 / 摄影精选"
+    },
+    "width": 1080,
+    "height": 1618
+  },
+  {
+    "id": "photo-06",
+    "category": "photography",
+    "image": "./assets/work-065.webp",
+    "title": {
+      "zh": "雪落江南",
+      "en": "Snow in Jiangnan"
+    },
+    "subtitle": {
+      "zh": "Nikon D750 / 摄影精选",
+      "en": "Nikon D750 / 摄影精选"
+    },
+    "width": 1626,
+    "height": 1080
+  },
+  {
+    "id": "pink",
+    "category": "ai",
+    "image": "./assets/image7.jpeg",
+    "title": {
+      "zh": "PINK SCENES",
+      "en": "Pink Scenes"
+    },
+    "subtitle": {
+      "zh": "黄灿灿相关场景素材 / 空间气质与统一色调",
+      "en": "黄灿灿相关场景素材 / 空间气质与统一色调"
+    },
+    "width": 2560,
+    "height": 1441,
+    "href": "https://geng040322.github.io/aigc.html"
+  },
+  {
+    "id": "pet",
+    "category": "design",
+    "image": "./assets/image43.jpeg",
+    "title": {
+      "zh": "宠爱有方",
+      "en": "A Thoughtful Companion"
+    },
+    "subtitle": {
+      "zh": "宠物用品品牌 / 从标志到应用系统",
+      "en": "宠物用品品牌 / 从标志到应用系统"
+    },
+    "width": 1684,
+    "height": 1191,
+    "href": "https://geng040322.github.io/cases/pet-brand.html"
+  },
+  {
+    "id": "hotel",
+    "category": "design",
+    "image": "./assets/image49.jpeg",
+    "title": {
+      "zh": "白噪音驿",
+      "en": "White Noise Hotel"
+    },
+    "subtitle": {
+      "zh": "酒店品牌视觉 / 让安静成为秩序",
+      "en": "酒店品牌视觉 / 让安静成为秩序"
+    },
+    "width": 1800,
+    "height": 637,
+    "href": "https://geng040322.github.io/cases/white-noise.html"
+  },
+  {
+    "id": "healing",
+    "category": "design",
+    "image": "./assets/image56.jpeg",
+    "title": {
+      "zh": "显愈之境",
+      "en": "A Place to Heal"
+    },
+    "subtitle": {
+      "zh": "情绪疗愈主题视觉 / 接住·显影·长成",
+      "en": "情绪疗愈主题视觉 / 接住·显影·长成"
+    },
+    "width": 640,
+    "height": 905,
+    "href": "https://geng040322.github.io/cases/healing.html"
+  },
+  {
+    "id": "culture",
+    "category": "design",
+    "image": "./assets/image62.jpeg",
+    "title": {
+      "zh": "文化入场",
+      "en": "Culture in Space"
+    },
+    "subtitle": {
+      "zh": "文创与展示空间 / 视觉应用延展",
+      "en": "文创与展示空间 / 视觉应用延展"
+    },
+    "width": 1811,
+    "height": 2560,
+    "href": "https://geng040322.github.io/visual.html"
+  },
+  {
+    "id": "type",
+    "category": "design",
+    "image": "./assets/image59.jpeg",
+    "title": {
+      "zh": "第一眼的吸引力",
+      "en": "At First Sight"
+    },
+    "subtitle": {
+      "zh": "字体与文化主题 / 视觉设计练习",
+      "en": "字体与文化主题 / 视觉设计练习"
+    },
+    "width": 1240,
+    "height": 1754,
+    "href": "https://geng040322.github.io/visual.html"
+  },
+  {
+    "id": "ae",
+    "category": "films",
+    "image": "./assets/image30.png",
+    "title": {
+      "zh": "把直播界面做成动态画面",
+      "en": "Motion for Live Broadcast"
+    },
+    "subtitle": {
+      "zh": "江苏广播电视总台 / AE界面动效制作",
+      "en": "江苏广播电视总台 / AE界面动效制作"
+    },
+    "width": 2206,
+    "height": 1258,
+    "href": "https://geng040322.github.io/video.html"
+  },
+  {
+    "id": "poster",
+    "category": "design",
+    "image": "./assets/image24.jpeg",
+    "title": {
+      "zh": "节点海报与视频封面",
+      "en": "Posters & Covers"
+    },
+    "subtitle": {
+      "zh": "八一主题 / 南京街访 / 发布适配",
+      "en": "八一主题 / 南京街访 / 发布适配"
+    },
+    "width": 900,
+    "height": 1600,
+    "href": "https://geng040322.github.io/visual.html"
+  },
+  {
+    "id": "practice",
+    "category": "design",
+    "image": "./assets/image67.jpeg",
+    "title": {
+      "zh": "在真实传播中完成表达",
+      "en": "Stories in the Field"
+    },
+    "subtitle": {
+      "zh": "电视采访 / 署名稿件 / 采风报道",
+      "en": "电视采访 / 署名稿件 / 采风报道"
+    },
+    "width": 1170,
+    "height": 2532,
+    "href": "https://geng040322.github.io/practice.html"
+  },
+  {
+    "id": "honors",
+    "category": "design",
+    "image": "./assets/image76.png",
+    "title": {
+      "zh": "用作品回应专业训练",
+      "en": "Recognition & Practice"
+    },
+    "subtitle": {
+      "zh": "专业竞赛 / 获奖与AIGC设计师证书",
+      "en": "专业竞赛 / 获奖与AIGC设计师证书"
+    },
+    "width": 1415,
+    "height": 2000,
+    "href": "https://geng040322.github.io/honors.html"
+  },
+  {
+    "id": "pet-play",
+    "category": "design",
+    "image": "./assets/image48.jpeg",
+    "title": {
+      "zh": "玩耍有方",
+      "en": "玩耍有方"
+    },
+    "subtitle": {
+      "zh": "项目延展画面 / 视觉设计",
+      "en": "Project detail / Visual design"
+    },
+    "width": 1490,
+    "height": 1054
+  },
+  {
+    "id": "healing-two",
+    "category": "design",
+    "image": "./assets/image57.jpeg",
+    "title": {
+      "zh": "显影",
+      "en": "显影"
+    },
+    "subtitle": {
+      "zh": "项目延展画面 / 视觉设计",
+      "en": "Project detail / Visual design"
+    },
+    "width": 640,
+    "height": 905
+  }
+]
