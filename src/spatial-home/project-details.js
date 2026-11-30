@@ -5,3 +5,6 @@ document.querySelector('#selectedGrid').addEventListener('click',e=>{const c=e.t
 modal.addEventListener('close',()=>{strip.replaceChildren();activeId=null});
 const title=document.querySelector('#dialogTitle');new MutationObserver(()=>{if(!modal.open)return;const works=window.gengProjects||[];fetch('./content.json').then(r=>r.json()).then(c=>{const found=c.projects.find(w=>[w.title.zh,w.title.en].includes(title.textContent));if(found&&found.id!==activeId)render(found.id);else if(!found)render(null)})}).observe(title,{childList:true});
 })();
+
+// Visible captions keep navigation icons understandable on touch and keyboard.
+document.querySelectorAll('#socialLinks a').forEach(a=>{const svg=a.querySelector('svg');if(!svg)return;const icon=document.createElement('span');icon.className='platform-icon';icon.setAttribute('aria-hidden','true');svg.replaceWith(icon);icon.append(svg);const caption=document.createElement('span');caption.className='platform-caption';caption.textContent=a.getAttribute('aria-label')||'';a.append(caption);new MutationObserver(()=>caption.textContent=a.getAttribute('aria-label')||'').observe(a,{attributes:true,attributeFilter:['aria-label']})});
