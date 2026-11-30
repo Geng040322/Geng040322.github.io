@@ -3,7 +3,7 @@
     {
       "id": "west",
       "category": "films",
-      "image": "./assets/west-cover.webp",
+      "image": "./assets/optimized/west-cover.webp",
       "title": {
         "zh": "西部计划",
         "en": "Journey West"
@@ -14,12 +14,19 @@
       },
       "width": 1086,
       "height": 1448,
-      "href": "https://weixin.qq.com/sph/A8oJlguauW"
+      "href": "./cases/video-1.html",
+      "video": "./western-plan.mp4",
+      "publications": [
+        {
+          "href": "https://weixin.qq.com/sph/A8oJlguauW",
+          "label": "微信视频号｜江苏共青团官方发布"
+        }
+      ]
     },
     {
       "id": "night-school",
       "category": "films",
-      "image": "./assets/image16.jpeg",
+      "image": "./assets/optimized/image16.webp",
       "title": {
         "zh": "宁青夜校",
         "en": "After Hours"
@@ -30,12 +37,19 @@
       },
       "width": 1086,
       "height": 1448,
-      "href": "https://weixin.qq.com/sph/AfR5YIBTmZ"
+      "href": "./cases/video-2.html",
+      "video": "./youth-night-school.mp4",
+      "publications": [
+        {
+          "href": "https://weixin.qq.com/sph/AfR5YIBTmZ",
+          "label": "微信视频号｜官方发布版本一"
+        }
+      ]
     },
     {
       "id": "deng",
       "category": "films",
-      "image": "./assets/image18.jpeg",
+      "image": "./assets/optimized/image18.webp",
       "title": {
         "zh": "一个名字消失了28年",
         "en": "A Name Remembered"
@@ -46,12 +60,23 @@
       },
       "width": 1672,
       "height": 941,
-      "href": "https://www.bilibili.com/video/BV1Dp3e6yEzk/"
+      "href": "./cases/video-3.html",
+      "video": "./deng-jiaxian.mp4",
+      "publications": [
+        {
+          "href": "https://weixin.qq.com/sph/AX0TCf8cXx",
+          "label": "微信视频号｜官方发布"
+        },
+        {
+          "href": "https://www.bilibili.com/video/BV1Dp3e6yEzk/",
+          "label": "哔哩哔哩｜发布版本"
+        }
+      ]
     },
     {
       "id": "history",
       "category": "films",
-      "image": "./assets/image21.jpeg",
+      "image": "./assets/optimized/image21.webp",
       "title": {
         "zh": "记忆与当下",
         "en": "Memory & the Present"
@@ -62,12 +87,23 @@
       },
       "width": 1672,
       "height": 941,
-      "href": "https://www.bilibili.com/video/BV1vPgc6REYs/"
+      "href": "./cases/video-4.html",
+      "video": "./japan-surrender.mp4",
+      "publications": [
+        {
+          "href": "https://weixin.qq.com/sph/Ab1wk0OSIV",
+          "label": "微信视频号｜官方发布"
+        },
+        {
+          "href": "https://www.bilibili.com/video/BV1vPgc6REYs/",
+          "label": "哔哩哔哩｜发布版本"
+        }
+      ]
     },
     {
       "id": "life",
       "category": "ai",
-      "image": "./assets/image40.jpeg",
+      "image": "./assets/optimized/image40.webp",
       "title": {
         "zh": "生命同歌",
         "en": "Chorus of Life"
@@ -78,12 +114,19 @@
       },
       "width": 1280,
       "height": 720,
-      "href": "https://geng040322.github.io/life-chorus.mp4"
+      "href": "./cases/life-chorus.html",
+      "video": "./life-chorus.mp4",
+      "publications": [
+        {
+          "href": "./cases/life-chorus.html",
+          "label": "查看完整制作说明"
+        }
+      ]
     },
     {
       "id": "lin",
       "category": "ai",
-      "image": "./assets/image6.jpeg",
+      "image": "./assets/optimized/image6.webp",
       "title": {
         "zh": "反差，写进画面",
         "en": "A Different Scene"
@@ -99,7 +142,7 @@
     {
       "id": "pink",
       "category": "ai",
-      "image": "./assets/image7.jpeg",
+      "image": "./assets/optimized/image7.webp",
       "title": {
         "zh": "PINK SCENES",
         "en": "Pink Scenes"
@@ -115,7 +158,7 @@
     {
       "id": "pet",
       "category": "design",
-      "image": "./assets/image43.jpeg",
+      "image": "./assets/optimized/image43.webp",
       "title": {
         "zh": "宠爱有方",
         "en": "A Thoughtful Companion"
@@ -131,7 +174,7 @@
     {
       "id": "hotel",
       "category": "design",
-      "image": "./assets/image49.jpeg",
+      "image": "./assets/optimized/image49.webp",
       "title": {
         "zh": "白噪音驿",
         "en": "White Noise Hotel"
@@ -147,7 +190,7 @@
     {
       "id": "healing",
       "category": "design",
-      "image": "./assets/image56.jpeg",
+      "image": "./assets/optimized/image56.webp",
       "title": {
         "zh": "显愈之境",
         "en": "A Place to Heal"
@@ -163,7 +206,7 @@
     {
       "id": "culture",
       "category": "design",
-      "image": "./assets/image62.jpeg",
+      "image": "./assets/optimized/image62.webp",
       "title": {
         "zh": "文化入场",
         "en": "Culture in Space"
@@ -179,7 +222,7 @@
     {
       "id": "type",
       "category": "design",
-      "image": "./assets/image59.jpeg",
+      "image": "./assets/optimized/image59.webp",
       "title": {
         "zh": "第一眼的吸引力",
         "en": "At First Sight"
@@ -195,7 +238,7 @@
     {
       "id": "ae",
       "category": "films",
-      "image": "./assets/image30.png",
+      "image": "./assets/optimized/image30.webp",
       "title": {
         "zh": "把直播界面做成动态画面",
         "en": "Motion for Live Broadcast"
@@ -206,12 +249,20 @@
       },
       "width": 2206,
       "height": 1258,
-      "href": "https://geng040322.github.io/video.html"
+      "href": "./cases/ae-motion.html",
+      "video": "./live-motion.mp4",
+      "publications": [
+        {
+          "href": "./cases/ae-motion.html",
+          "label": "查看完整制作说明"
+        }
+      ],
+      "note": "当前播放为5秒绿背动效素材；制作工程可在下方查看。"
     },
     {
       "id": "poster",
       "category": "design",
-      "image": "./assets/image24.jpeg",
+      "image": "./assets/optimized/image24.webp",
       "title": {
         "zh": "节点海报与视频封面",
         "en": "Posters & Covers"
@@ -227,7 +278,7 @@
     {
       "id": "practice",
       "category": "design",
-      "image": "./assets/image67.jpeg",
+      "image": "./assets/optimized/image67.webp",
       "title": {
         "zh": "在真实传播中完成表达",
         "en": "Stories in the Field"
@@ -243,7 +294,7 @@
     {
       "id": "honors",
       "category": "design",
-      "image": "./assets/image76.png",
+      "image": "./assets/optimized/image76.webp",
       "title": {
         "zh": "用作品回应专业训练",
         "en": "Recognition & Practice"

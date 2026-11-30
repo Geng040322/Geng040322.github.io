@@ -2,7 +2,7 @@
   {
     "id": "west",
     "category": "films",
-    "image": "./assets/west-cover.webp",
+    "image": "./assets/optimized/west-cover.webp",
     "title": {
       "zh": "西部计划",
       "en": "Journey West"
@@ -18,7 +18,7 @@
   {
     "id": "night-school",
     "category": "films",
-    "image": "./assets/image16.jpeg",
+    "image": "./assets/optimized/image16.webp",
     "title": {
       "zh": "宁青夜校",
       "en": "After Hours"
@@ -34,7 +34,7 @@
   {
     "id": "deng",
     "category": "films",
-    "image": "./assets/image18.jpeg",
+    "image": "./assets/optimized/image18.webp",
     "title": {
       "zh": "一个名字消失了28年",
       "en": "A Name Remembered"
@@ -50,7 +50,7 @@
   {
     "id": "history",
     "category": "films",
-    "image": "./assets/image21.jpeg",
+    "image": "./assets/optimized/image21.webp",
     "title": {
       "zh": "记忆与当下",
       "en": "Memory & the Present"
@@ -66,7 +66,7 @@
   {
     "id": "life",
     "category": "ai",
-    "image": "./assets/image40.jpeg",
+    "image": "./assets/optimized/image40.webp",
     "title": {
       "zh": "生命同歌",
       "en": "Chorus of Life"
@@ -82,7 +82,7 @@
   {
     "id": "lin",
     "category": "ai",
-    "image": "./assets/image6.jpeg",
+    "image": "./assets/optimized/image6.webp",
     "title": {
       "zh": "反差，写进画面",
       "en": "A Different Scene"
@@ -188,7 +188,7 @@
   {
     "id": "pink",
     "category": "ai",
-    "image": "./assets/image7.jpeg",
+    "image": "./assets/optimized/image7.webp",
     "title": {
       "zh": "PINK SCENES",
       "en": "Pink Scenes"
@@ -204,7 +204,7 @@
   {
     "id": "pet",
     "category": "design",
-    "image": "./assets/image43.jpeg",
+    "image": "./assets/optimized/image43.webp",
     "title": {
       "zh": "宠爱有方",
       "en": "A Thoughtful Companion"
@@ -220,7 +220,7 @@
   {
     "id": "hotel",
     "category": "design",
-    "image": "./assets/image49.jpeg",
+    "image": "./assets/optimized/image49.webp",
     "title": {
       "zh": "白噪音驿",
       "en": "White Noise Hotel"
@@ -236,7 +236,7 @@
   {
     "id": "healing",
     "category": "design",
-    "image": "./assets/image56.jpeg",
+    "image": "./assets/optimized/image56.webp",
     "title": {
       "zh": "显愈之境",
       "en": "A Place to Heal"
@@ -252,7 +252,7 @@
   {
     "id": "culture",
     "category": "design",
-    "image": "./assets/image62.jpeg",
+    "image": "./assets/optimized/image62.webp",
     "title": {
       "zh": "文化入场",
       "en": "Culture in Space"
@@ -268,7 +268,7 @@
   {
     "id": "type",
     "category": "design",
-    "image": "./assets/image59.jpeg",
+    "image": "./assets/optimized/image59.webp",
     "title": {
       "zh": "第一眼的吸引力",
       "en": "At First Sight"
@@ -284,7 +284,7 @@
   {
     "id": "ae",
     "category": "films",
-    "image": "./assets/image30.png",
+    "image": "./assets/optimized/image30.webp",
     "title": {
       "zh": "把直播界面做成动态画面",
       "en": "Motion for Live Broadcast"
@@ -300,7 +300,7 @@
   {
     "id": "poster",
     "category": "design",
-    "image": "./assets/image24.jpeg",
+    "image": "./assets/optimized/image24.webp",
     "title": {
       "zh": "节点海报与视频封面",
       "en": "Posters & Covers"
@@ -316,7 +316,7 @@
   {
     "id": "practice",
     "category": "design",
-    "image": "./assets/image67.jpeg",
+    "image": "./assets/optimized/image67.webp",
     "title": {
       "zh": "在真实传播中完成表达",
       "en": "Stories in the Field"
@@ -332,7 +332,7 @@
   {
     "id": "honors",
     "category": "design",
-    "image": "./assets/image76.png",
+    "image": "./assets/optimized/image76.webp",
     "title": {
       "zh": "用作品回应专业训练",
       "en": "Recognition & Practice"
@@ -348,7 +348,7 @@
   {
     "id": "pet-play",
     "category": "design",
-    "image": "./assets/image48.jpeg",
+    "image": "./assets/optimized/image48.webp",
     "title": {
       "zh": "玩耍有方",
       "en": "玩耍有方"
@@ -363,7 +363,7 @@
   {
     "id": "healing-two",
     "category": "design",
-    "image": "./assets/image57.jpeg",
+    "image": "./assets/optimized/image57.webp",
     "title": {
       "zh": "显影",
       "en": "显影"
